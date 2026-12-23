@@ -72,7 +72,7 @@ s:[
 {h:'Numbers we have to hit',t:`<p>Every requirement in the review comes with the test that proves it. For rocks and craters, that means driving at 20 random layouts and recording how far away each one is spotted.</p><p>These are targets. Building and testing come next, before the competition in May 2027.</p>`,v:T(['What','Target'],[['Rocks and craters found within 2.5 m','95%'],['New obstacle on the map','within 0.6 s'],['Position error','5 cm and 2°'],['Distance kept from obstacles','20 cm'],['Stop after a stop command','within 0.1 s'],['Perception load on the Jetson','40% or less']])}
 ]},
 
-{id:'line',g:'Robots and autonomy',t:'Line-following racer',one:'The fastest robot of 16 teams. It won the class race and never failed in ten competition runs.',img:'img/race.jpg',photo:1,
+{id:'line',vid:'race.mp4',pos:'img/race.jpg',g:'Robots and autonomy',t:'Line-following racer',one:'The fastest robot of 16 teams. It won the class race and never failed in ten competition runs.',img:'img/race.jpg',photo:1,
 role:'Robot software',team:'Team project, Advanced Computer Programming',when:'Fall 2026',
 tools:['MicroPython','XRP robot','Reflectance sensors','Rangefinder','Gyro'],
 hi:[['1st of 16','teams in the race'],['10 of 10','runs finished'],['3 states','out, turn, return']],
@@ -110,7 +110,7 @@ s:[
 {h:'Before and after',t:`<p>The Intel research lab, from a tangle to clean corridors in five steps.</p>`,v:F('img/slam-ba-intel.jpg','Intel lab, first guess and solved')}
 ]},
 
-{id:'quad',g:'Estimation, planning and control',t:'Quadrotor simulator',one:'A drone built from its equations: dynamics, motors, cascaded control and a mission state machine.',img:'img/quad-line1.jpg',
+{id:'quad',g:'Estimation, planning and control',t:'Quadrotor simulator',one:'A drone built from its equations: dynamics, motors, cascaded control and a mission state machine.',img:'img/quad-diagram.jpg',
 role:'Dynamics, control and mission logic',team:'Individual, course final',when:'Fall 2026',
 tools:['MATLAB','ode45'],
 hi:[['2.5 cm','largest height error'],['1.35 s','to settle on a waypoint'],['5 modes','idle to landing']],
@@ -189,7 +189,7 @@ s:[
 {h:'Making it live',t:`<p>The Arduino sends faster than Python can draw, so the picture fell seconds behind. I throw away everything but the newest reading, and the lag is gone.</p>`,c:['flush']}
 ]},
 
-{id:'e46',g:'Hardware',t:'2000 BMW 323i',one:'The car did not run and I had never worked on one. I found the faults and got it running.',img:'img/car.jpg',photo:1,
+{id:'e46',tag:'Fault codes, electrical debugging, repair',g:'Hardware',t:'2000 BMW 323i',one:'The car did not run and I had never worked on one. I found the faults and got it running.',img:'img/car-brake.jpg',photo:1,
 role:'Everything',team:'Personal project',when:'2026',tools:[],
 hi:[['Did not run','when I started'],['Runs','now']],
 skills:['Electrical debugging','CAN bus','Vacuum systems','Mechanical repair','Root cause analysis'],
